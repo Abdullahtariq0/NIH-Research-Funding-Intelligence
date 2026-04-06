@@ -33,8 +33,4 @@ NIH funding precedes clinical trials by **3–7 years** — making this database
 | `program_officers` | NIH program officers managing grants | `full_name`, `first_name`, `last_name` |
 | `covid_responses` | COVID-19 response codes | `covid_response_code` |
 
-**Scale:** 500,000+ grant records · Decades of NIH funding history · Updated monthly
-
----
-
-## Schema Diagram
+**Scale:** 500,000+ grant records · Decades of NIH funding history · Updated monthly/ Weekly. 
